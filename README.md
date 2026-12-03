@@ -55,4 +55,4 @@ ingreso de un cliente en un apartado admin (debería salir un acceso denegado), 
 La base de datos es MecaAutoAA01.sql, contiene todo el proyecto, si es necesario revíselo.
 
 VIDEO:
-https://institutocordillera-my.sharepoint.com/:v:/g/personal/julian_condor_parreno_estudiantes_cordillera_edu_ec/IQBJI7tDyjjaR5VFU4tWOahsASh0FO-N0v_SN5vuxB1oxzM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=yF2hvm
+https://institutocordillera-my.sharepoint.com/:v:/g/personal/julian_condor_parreno_estudiantes_cordillera_edu_ec/IQDX4SfV5zgdQoD0BbXQ9SjEAe7KI5JHnceKi5ne_uWqgzc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=lvmwon
